@@ -1,0 +1,167 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4fdf4; /* Very light green background */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Header Fixed & Boro Korar Jonno --- */
+header {
+    background-color: #e2f0c2;
+    padding: 5px 5px;          /* Padding bariye header ta ektu mota kora hoyeche */
+    position: fixed;              /* Scroll korleo upore fix thakbe */
+    width: 100%;                  /* Puro width nibe */
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: -2px -2px;
+    background-color: #e2f0c2;
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+}
+
+.header-logo {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-area h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #14c031;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.menu-icon, .search-icon {
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* --- Banner --- */
+.banner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    padding-top: 20px;
+}
+
+.banner img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+/* --- Contact Buttons Section --- */
+.contact-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Button Base Styles */
+.contact-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 80%;
+    max-width: 350px;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    border-radius: 8px;
+    background-color: #5b9c5d; /* Base Green */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Icon Sizing */
+.contact-btn i {
+    font-size: 24px;
+    transition: transform 0.3s ease;
+}
+
+/* --- Interactive Hover Effects --- */
+.contact-btn:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+    background-color: #4a854c;
+}
+
+.contact-btn:hover i {
+    transform: rotate(15deg) scale(1.2);
+}
+
+/* --- Specific Hover Colors for Brand Recognition --- */
+.whatsapp:hover { background-color: #25D366; } 
+.mobile:hover { background-color: #007bff; } 
+.linkedin:hover { background-color: #0077b5; } 
+.website:hover { background-color: #ff9800; } 
+.github:hover { background-color: #333333; } 
+/* --- Footer --- */
+footer {
+    background-color: #85bf88;
+    padding: 10px 15px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #333;
+    font-size: 14px;
+}
+
+.info-icon, .edit-btn {
+    background-color: #dcedc8;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.edit-btn {
+    background-color: #fff;
+}
+
+.edit-btn:hover, .info-icon:hover {
+    background-color: #aed581;
+}
+.fa-github {
+    color: #ffffff;
+}
