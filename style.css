@@ -16,9 +16,12 @@ body {
 /* --- Header Fixed & Boro Korar Jonno --- */
 header {
     background-color: #e2f0c2;
-    padding: 5px 5px;          /* Padding bariye header ta ektu mota kora hoyeche */
-    position: fixed;              /* Scroll korleo upore fix thakbe */
-    width: 100%;                  /* Puro width nibe */
+    padding: 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
 .header-container {
@@ -62,7 +65,7 @@ header {
 /* --- Banner --- */
 .banner {
     width: 100%;
-    margin: 50px 0 20px 0;
+    margin: 50px;
     padding: 0;
 }
 
@@ -70,7 +73,6 @@ header {
     display: block;
     width: 100%;
     height: auto;
-    max-height: none;
     object-fit: contain;
 }
 
