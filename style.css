@@ -11,7 +11,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    padding-top: 60px; /* Header er jonno jayga (Header jodi 60px lomba hoy) */
+    /* Header ke ar banner ke alada korte ekhane padding deya hoyni */
 }
 
 /* --- Header Fixed --- */
@@ -19,19 +19,21 @@ header {
     background-color: #e2f0c2;
     padding: 5px 10px; 
     position: fixed;              
-    top: 0;         /* Header ke ekebare upore rakhe */
+    top: 0;         
     left: 0;
     width: 100%;                  
-    z-index: 1000;  /* Onno element er upore rakhe */
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sundor ekta chaya */
+    z-index: 1000;  
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    display: flex;
+    align-items: center;
+    height: 50px; /* Header er fix height */
 }
 
 .header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #e2f0c2;
-    /* padding: -2px -2px; ETA INVALID CHILO, MUCHIYE DIYECHI */
+    width: 100%;
 }
 
 .logo-area {
@@ -43,8 +45,8 @@ header {
 }
 
 .header-logo {
-    width: 40px;
-    height: 40px;
+    width: 35px; 
+    height: 35px;
     flex-shrink: 0;
     border-radius: 50%;
     object-fit: cover;
@@ -53,7 +55,7 @@ header {
 .logo-area h2 {
     font-size: 18px;
     font-weight: bold;
-    color: #14c031; /* Apnar green color */
+    color: #14c031; 
     margin: 0;
     white-space: nowrap;
 }
@@ -64,30 +66,33 @@ header {
     color: #333;
 }
 
-/* --- Banner --- */
+/* --- Banner (Header er sathe lagan) --- */
 .banner {
     width: 100%;
     display: flex;
     justify-content: center;
-    margin-bottom: 20px;
-    /* padding-top: 100px; ETA BAD DIYECHI, KARON eta boro faka jayga toiri korchilo */
+    margin-top: 50px !important; /* Header er height onujayi gap (jate banner header er niche boshe) */
+    margin-bottom: 0 !important; /* Banner er niche kono gap nei */
+    padding: 0 !important;
+    line-height: 0; 
 }
 
 .banner img {
     width: 100%;
     height: auto;
     object-fit: contain;
-    display: block; /* Extra space niche create kore na */
+    display: block;
 }
 
-/* --- Contact Buttons Section --- */
+/* --- Contact Buttons Section (Banner er niche gap) --- */
 .contact-section {
     flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
-    padding: 20px;
+    gap: 20px;              /* Button gulor majhe gap */
+    padding: 0 20px 20px 20px;
+    margin-top: 30px;       /* Banner ar Button er majhe gap (ei number ta barate/komate paren) */
 }
 
 /* Button Base Styles */
