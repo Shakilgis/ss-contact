@@ -65,14 +65,13 @@ header {
     display: flex;
     justify-content: center;
     margin-bottom: 20px;
-    padding-top: 2px;
 }
 
 .banner img {
     width: 100%;
-    height: auto !important;
-    max-height: none !important;
-    object-fit: contain !important;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
 }
 
 /* --- Contact Buttons Section --- */
