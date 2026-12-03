@@ -6,26 +6,23 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-body {
+html, body {
     background-color: #f4fdf4;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    /* Header er height 55px, tai body te 55px padding dilam jate banner header er niche theke shuru hoy */
-    padding-top: 55px; 
+    /* Header ar banner er majhe extra gap na rakhar jonno ekhane padding nei */
+    overflow-x: hidden; 
 }
 
 /* --- Header Fixed --- */
 header {
     background-color: #e2f0c2;
-    padding: 0 15px; 
+    padding: 5px 10px; 
     position: fixed;              
     top: 0;         
     left: 0;
     width: 100%;                  
     z-index: 1000;  
     box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
-    height: 55px; /* Fix Height */
+    height: 50px; /* Header er height fix */
     display: flex;
     align-items: center;
 }
@@ -46,7 +43,6 @@ header {
 .header-logo {
     width: 35px; 
     height: 35px;
-    flex-shrink: 0;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -56,7 +52,6 @@ header {
     font-weight: bold;
     color: #14c031; 
     margin: 0;
-    white-space: nowrap;
 }
 
 .menu-icon, .search-icon {
@@ -65,33 +60,33 @@ header {
     color: #333;
 }
 
-/* --- Banner --- */
-.banner {
+/* --- Banner Wrapper (Gap problem solve korar jonno) --- */
+.banner-wrapper {
+    margin-top: 50px; /* Header er thik nicher jaygay bosabe */
     width: 100%;
-    display: flex;
-    justify-content: center;
-    margin: 0 !important;
-    padding: 0 !important;
-    line-height: 0; 
+    display: block;
+    line-height: 0; /* Image er niche jei invisible gap thake, seta remove korbe */
+    font-size: 0;   /* Extra gap remove korar jonno */
+    padding: 0;
 }
 
-.banner img {
+.banner-wrapper img {
     width: 100%;
-    height: auto; /* Image tar nijer height onujayi thakbe */
-    max-height: 500px; /* Jodi image onek lomba hoy, ekhane limit thakbe */
-    object-fit: contain; /* Image purota dekhabe, kichu katbe na */
-    display: block;
+    height: auto;
+    display: block; /* Image ke block element banabe, jate niche gap na thake */
+    margin: 0;
+    padding: 0;
+    object-fit: cover;
 }
 
 /* --- Contact Buttons Section --- */
 .contact-section {
-    flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 15px;
+    gap: 20px;              
     padding: 20px;
-    margin-top: 25px; /* Banner ar Button er majhe gap */
+    margin-top: 30px; /* Banner ar Button er majhe gap (apni chaile barate/komate paren) */
 }
 
 /* Button Base Styles */
@@ -113,13 +108,11 @@ header {
     transition: all 0.3s ease;
 }
 
-/* Icon Sizing */
 .contact-btn i {
     font-size: 24px;
     transition: transform 0.3s ease;
 }
 
-/* --- Interactive Hover Effects --- */
 .contact-btn:hover {
     transform: translateY(-5px) scale(1.02);
     box-shadow: 0 10px 15px rgba(0,0,0,0.2);
@@ -141,7 +134,7 @@ header {
 footer {
     background-color: #85bf88;
     padding: 10px 15px;
-    margin-top: auto; /* Footer ke ekdom niche rakhe */
+    margin-top: 30px;
 }
 
 .footer-container {
@@ -162,15 +155,6 @@ footer {
     justify-content: center;
     align-items: center;
     cursor: pointer;
-    transition: background 0.3s;
-}
-
-.edit-btn {
-    background-color: #fff;
-}
-
-.edit-btn:hover, .info-icon:hover {
-    background-color: #aed581;
 }
 
 .fa-github {
