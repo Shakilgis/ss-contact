@@ -16,12 +16,9 @@ body {
 /* --- Header Fixed & Boro Korar Jonno --- */
 header {
     background-color: #e2f0c2;
-    padding: 5px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
+    padding: 5px 5px;          /* Padding bariye header ta ektu mota kora hoyeche */
+    position: fixed;              /* Scroll korleo upore fix thakbe */
+    width: 100%;                  /* Puro width nibe */
 }
 
 .header-container {
@@ -65,15 +62,17 @@ header {
 /* --- Banner --- */
 .banner {
     width: 100%;
-    padding: 20px;
-    margin-top: 20px; 
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    padding-top: 100px;
 }
 
 .banner img {
-    display: block;
     width: 100%;
-    height: auto;
-    object-fit: contain;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
 }
 
 /* --- Contact Buttons Section --- */
