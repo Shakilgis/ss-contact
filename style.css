@@ -1,4 +1,4 @@
-/* --- Basic Reset --- */
+/* Basic Reset */
 * {
     margin: 0;
     padding: 0;
@@ -6,43 +6,41 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-html, body {
-    background-color: #f4fdf4;
-    /* Header ar banner er majhe extra gap na rakhar jonno ekhane padding nei */
-    overflow-x: hidden; 
+body {
+    background-color: #f4fdf4; /* Very light green background */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-/* --- Header Fixed --- */
+/* --- Header Fixed & Boro Korar Jonno --- */
 header {
     background-color: #e2f0c2;
-    padding: 5px 5px; 
-    position: fixed;              
-    top: 0;         
-    left: 0;
-    width: 100%;                  
-    z-index: 1000;  
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
-    height: 50px; /* Header er height fix */
-    display: flex;
-    align-items: center;
+    padding: 5px 5px;          /* Padding bariye header ta ektu mota kora hoyeche */
+    position: fixed;              /* Scroll korleo upore fix thakbe */
+    width: 100%;                  /* Puro width nibe */
 }
 
 .header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 100%;
+    padding: -2px -2px;
+    background-color: #e2f0c2;
 }
 
 .logo-area {
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 10px;
+    flex-wrap: nowrap;
 }
 
 .header-logo {
-    width: 35px; 
-    height: 35px;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -50,8 +48,9 @@ header {
 .logo-area h2 {
     font-size: 18px;
     font-weight: bold;
-    color: #14c031; 
+    color: #14c031;
     margin: 0;
+    white-space: nowrap;
 }
 
 .menu-icon, .search-icon {
@@ -60,33 +59,29 @@ header {
     color: #333;
 }
 
-/* --- Banner Wrapper (Gap problem solve korar jonno) --- */
-.banner-wrapper {
-    margin-top: -5px; /* Header er thik nicher jaygay bosabe */
+/* --- Banner --- */
+.banner {
     width: 100%;
-    display: block;
-    line-height: 0; /* Image er niche jei invisible gap thake, seta remove korbe */
-    font-size: 0;   /* Extra gap remove korar jonno */
-    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    padding-top: 20px;
 }
 
-.banner-wrapper img {
+.banner img {
     width: 100%;
-    height: auto;
-    display: block; /* Image ke block element banabe, jate niche gap na thake */
-    margin: 0;
-    padding: 0;
+    max-height: 350px;
     object-fit: cover;
 }
 
 /* --- Contact Buttons Section --- */
 .contact-section {
+    flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2px;              
-    padding: 2px;
-    margin-top: 3px; /* Banner ar Button er majhe gap (apni chaile barate/komate paren) */
+    gap: 20px;
+    padding: 20px;
 }
 
 /* Button Base Styles */
@@ -103,16 +98,20 @@ header {
     font-weight: bold;
     color: white;
     border-radius: 8px;
-    background-color: #5b9c5d;
+    background-color: #5b9c5d; /* Base Green */
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
 }
 
+/* Icon Sizing */
 .contact-btn i {
     font-size: 24px;
     transition: transform 0.3s ease;
 }
 
+/* --- Interactive Hover Effects --- */
 .contact-btn:hover {
     transform: translateY(-5px) scale(1.02);
     box-shadow: 0 10px 15px rgba(0,0,0,0.2);
@@ -123,18 +122,16 @@ header {
     transform: rotate(15deg) scale(1.2);
 }
 
-/* --- Specific Hover Colors --- */
+/* --- Specific Hover Colors for Brand Recognition --- */
 .whatsapp:hover { background-color: #25D366; } 
 .mobile:hover { background-color: #007bff; } 
 .linkedin:hover { background-color: #0077b5; } 
 .website:hover { background-color: #ff9800; } 
 .github:hover { background-color: #333333; } 
-
 /* --- Footer --- */
 footer {
     background-color: #85bf88;
     padding: 10px 15px;
-    margin-top: 30px;
 }
 
 .footer-container {
@@ -155,8 +152,16 @@ footer {
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    transition: background 0.3s;
 }
 
+.edit-btn {
+    background-color: #fff;
+}
+
+.edit-btn:hover, .info-icon:hover {
+    background-color: #aed581;
+}
 .fa-github {
     color: #ffffff;
 }
