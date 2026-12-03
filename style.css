@@ -6,12 +6,10 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-body {
+html, body {
     background-color: #f4fdf4;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    /* Header ke ar banner ke alada korte ekhane padding deya hoyni */
+    /* Header ar banner er majhe extra gap na rakhar jonno ekhane padding nei */
+    overflow-x: hidden; 
 }
 
 /* --- Header Fixed --- */
@@ -24,9 +22,9 @@ header {
     width: 100%;                  
     z-index: 1000;  
     box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    height: 50px; /* Header er height fix */
     display: flex;
     align-items: center;
-    height: 50px; /* Header er fix height */
 }
 
 .header-container {
@@ -38,16 +36,13 @@ header {
 
 .logo-area {
     display: flex;
-    flex-direction: row;
     align-items: center;
     gap: 10px;
-    flex-wrap: nowrap;
 }
 
 .header-logo {
     width: 35px; 
     height: 35px;
-    flex-shrink: 0;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -57,7 +52,6 @@ header {
     font-weight: bold;
     color: #14c031; 
     margin: 0;
-    white-space: nowrap;
 }
 
 .menu-icon, .search-icon {
@@ -66,33 +60,33 @@ header {
     color: #333;
 }
 
-/* --- Banner (Header er sathe lagan) --- */
-.banner {
+/* --- Banner Wrapper (Gap problem solve korar jonno) --- */
+.banner-wrapper {
+    margin-top: 50px; /* Header er thik nicher jaygay bosabe */
     width: 100%;
-    display: flex;
-    justify-content: center;
-    margin-top: 50px !important; /* Header er height onujayi gap (jate banner header er niche boshe) */
-    margin-bottom: 0 !important; /* Banner er niche kono gap nei */
-    padding: 0 !important;
-    line-height: 0; 
+    display: block;
+    line-height: 0; /* Image er niche jei invisible gap thake, seta remove korbe */
+    font-size: 0;   /* Extra gap remove korar jonno */
+    padding: 0;
 }
 
-.banner img {
+.banner-wrapper img {
     width: 100%;
     height: auto;
-    object-fit: contain;
-    display: block;
+    display: block; /* Image ke block element banabe, jate niche gap na thake */
+    margin: 0;
+    padding: 0;
+    object-fit: cover;
 }
 
-/* --- Contact Buttons Section (Banner er niche gap) --- */
+/* --- Contact Buttons Section --- */
 .contact-section {
-    flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;              /* Button gulor majhe gap */
-    padding: 0 20px 20px 20px;
-    margin-top: 30px;       /* Banner ar Button er majhe gap (ei number ta barate/komate paren) */
+    gap: 20px;              
+    padding: 20px;
+    margin-top: 30px; /* Banner ar Button er majhe gap (apni chaile barate/komate paren) */
 }
 
 /* Button Base Styles */
@@ -112,17 +106,13 @@ header {
     background-color: #5b9c5d;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     transition: all 0.3s ease;
-    position: relative;
-    overflow: hidden;
 }
 
-/* Icon Sizing */
 .contact-btn i {
     font-size: 24px;
     transition: transform 0.3s ease;
 }
 
-/* --- Interactive Hover Effects --- */
 .contact-btn:hover {
     transform: translateY(-5px) scale(1.02);
     box-shadow: 0 10px 15px rgba(0,0,0,0.2);
@@ -144,6 +134,7 @@ header {
 footer {
     background-color: #85bf88;
     padding: 10px 15px;
+    margin-top: 30px;
 }
 
 .footer-container {
@@ -164,15 +155,6 @@ footer {
     justify-content: center;
     align-items: center;
     cursor: pointer;
-    transition: background 0.3s;
-}
-
-.edit-btn {
-    background-color: #fff;
-}
-
-.edit-btn:hover, .info-icon:hover {
-    background-color: #aed581;
 }
 
 .fa-github {
