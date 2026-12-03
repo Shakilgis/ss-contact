@@ -62,7 +62,7 @@ header {
 
 /* --- Banner Wrapper (Gap problem solve korar jonno) --- */
 .banner-wrapper {
-    margin-top: 50px; /* Header er thik nicher jaygay bosabe */
+    margin-top: 5px; /* Header er thik nicher jaygay bosabe */
     width: 100%;
     display: block;
     line-height: 0; /* Image er niche jei invisible gap thake, seta remove korbe */
@@ -84,9 +84,9 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;              
-    padding: 20px;
-    margin-top: 30px; /* Banner ar Button er majhe gap (apni chaile barate/komate paren) */
+    gap: 2px;              
+    padding: 2px;
+    margin-top: 3px; /* Banner ar Button er majhe gap (apni chaile barate/komate paren) */
 }
 
 /* Button Base Styles */
