@@ -1,4 +1,4 @@
-/* Basic Reset */
+/* --- Basic Reset --- */
 * {
     margin: 0;
     padding: 0;
@@ -7,26 +7,31 @@
 }
 
 body {
-    background-color: #f4fdf4; /* Very light green background */
+    background-color: #f4fdf4;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    padding-top: 60px; /* Header er jonno jayga (Header jodi 60px lomba hoy) */
 }
 
-/* --- Header Fixed & Boro Korar Jonno --- */
+/* --- Header Fixed --- */
 header {
     background-color: #e2f0c2;
-    padding: 5px 5px;          /* Padding bariye header ta ektu mota kora hoyeche */
-    position: fixed;              /* Scroll korleo upore fix thakbe */
-    width: 100%;                  /* Puro width nibe */
+    padding: 5px 10px; 
+    position: fixed;              
+    top: 0;         /* Header ke ekebare upore rakhe */
+    left: 0;
+    width: 100%;                  
+    z-index: 1000;  /* Onno element er upore rakhe */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sundor ekta chaya */
 }
 
 .header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: -2px -2px;
     background-color: #e2f0c2;
+    /* padding: -2px -2px; ETA INVALID CHILO, MUCHIYE DIYECHI */
 }
 
 .logo-area {
@@ -48,7 +53,7 @@ header {
 .logo-area h2 {
     font-size: 18px;
     font-weight: bold;
-    color: #14c031;
+    color: #14c031; /* Apnar green color */
     margin: 0;
     white-space: nowrap;
 }
@@ -65,14 +70,14 @@ header {
     display: flex;
     justify-content: center;
     margin-bottom: 20px;
-    padding-top: 100px;
+    /* padding-top: 100px; ETA BAD DIYECHI, KARON eta boro faka jayga toiri korchilo */
 }
 
 .banner img {
     width: 100%;
-    height: auto !important;
-    max-height: none !important;
-    object-fit: contain !important;
+    height: auto;
+    object-fit: contain;
+    display: block; /* Extra space niche create kore na */
 }
 
 /* --- Contact Buttons Section --- */
@@ -99,7 +104,7 @@ header {
     font-weight: bold;
     color: white;
     border-radius: 8px;
-    background-color: #5b9c5d; /* Base Green */
+    background-color: #5b9c5d;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     transition: all 0.3s ease;
     position: relative;
@@ -123,12 +128,13 @@ header {
     transform: rotate(15deg) scale(1.2);
 }
 
-/* --- Specific Hover Colors for Brand Recognition --- */
+/* --- Specific Hover Colors --- */
 .whatsapp:hover { background-color: #25D366; } 
 .mobile:hover { background-color: #007bff; } 
 .linkedin:hover { background-color: #0077b5; } 
 .website:hover { background-color: #ff9800; } 
 .github:hover { background-color: #333333; } 
+
 /* --- Footer --- */
 footer {
     background-color: #85bf88;
@@ -163,6 +169,7 @@ footer {
 .edit-btn:hover, .info-icon:hover {
     background-color: #aed581;
 }
+
 .fa-github {
     color: #ffffff;
 }
