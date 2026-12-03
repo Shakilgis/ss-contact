@@ -15,7 +15,7 @@ html, body {
 /* --- Header Fixed --- */
 header {
     background-color: #e2f0c2;
-    padding: 5px 10px; 
+    padding: 5px 5px; 
     position: fixed;              
     top: 0;         
     left: 0;
@@ -62,7 +62,7 @@ header {
 
 /* --- Banner Wrapper (Gap problem solve korar jonno) --- */
 .banner-wrapper {
-    margin-top: 5px; /* Header er thik nicher jaygay bosabe */
+    margin-top: -5px; /* Header er thik nicher jaygay bosabe */
     width: 100%;
     display: block;
     line-height: 0; /* Image er niche jei invisible gap thake, seta remove korbe */
