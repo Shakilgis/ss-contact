@@ -1,4 +1,4 @@
-/* --- Basic Reset --- */
+/* Basic Reset */
 * {
     margin: 0;
     padding: 0;
@@ -7,45 +7,39 @@
 }
 
 body {
-    background-color: #f4fdf4;
+    background-color: #f4fdf4; /* Very light green background */
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    /* Header er height 55px, tai body te 55px padding dilam */
-    padding-top: 55px; 
 }
 
-/* --- Header Fixed --- */
+/* --- Header Fixed & Boro Korar Jonno --- */
 header {
     background-color: #e2f0c2;
-    padding: 0 15px; 
-    position: fixed;              
-    top: 0;         
-    left: 0;
-    width: 100%;                  
-    z-index: 1000;  
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
-    height: 55px; /* Fix Height */
-    display: flex;
-    align-items: center;
+    padding: 5px 5px;          /* Padding bariye header ta ektu mota kora hoyeche */
+    position: fixed;              /* Scroll korleo upore fix thakbe */
+    width: 100%;                  /* Puro width nibe */
 }
 
 .header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 100%;
+    padding: -2px -2px;
+    background-color: #e2f0c2;
 }
 
 .logo-area {
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 10px;
+    flex-wrap: nowrap;
 }
 
 .header-logo {
-    width: 35px; 
-    height: 35px;
+    width: 40px;
+    height: 40px;
     flex-shrink: 0;
     border-radius: 50%;
     object-fit: cover;
@@ -54,7 +48,7 @@ header {
 .logo-area h2 {
     font-size: 18px;
     font-weight: bold;
-    color: #14c031; 
+    color: #14c031;
     margin: 0;
     white-space: nowrap;
 }
@@ -70,17 +64,14 @@ header {
     width: 100%;
     display: flex;
     justify-content: center;
-    margin: 0 !important;
-    padding: 0 !important;
-    line-height: 0; 
+    margin-bottom: 20px;
+    padding-top: 20px;
 }
 
 .banner img {
     width: 100%;
-    height: auto;          /* Image tar nijer height onujayi thakbe */
-    max-height: 450px;     /* Jodi image onek lomba hoy, max ekhane limit thakbe */
-    object-fit: contain;   /* Eta image ke kete felbe na, purota dekhabe */
-    display: block;
+    max-height: 350px;
+    object-fit: cover;
 }
 
 /* --- Contact Buttons Section --- */
@@ -89,9 +80,8 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 15px;
+    gap: 20px;
     padding: 20px;
-    margin-top: 20px; /* Banner ar Button er majhe gap */
 }
 
 /* Button Base Styles */
@@ -108,9 +98,11 @@ header {
     font-weight: bold;
     color: white;
     border-radius: 8px;
-    background-color: #5b9c5d;
+    background-color: #5b9c5d; /* Base Green */
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
 }
 
 /* Icon Sizing */
@@ -130,18 +122,16 @@ header {
     transform: rotate(15deg) scale(1.2);
 }
 
-/* --- Specific Hover Colors --- */
+/* --- Specific Hover Colors for Brand Recognition --- */
 .whatsapp:hover { background-color: #25D366; } 
 .mobile:hover { background-color: #007bff; } 
 .linkedin:hover { background-color: #0077b5; } 
 .website:hover { background-color: #ff9800; } 
 .github:hover { background-color: #333333; } 
-
 /* --- Footer --- */
 footer {
     background-color: #85bf88;
     padding: 10px 15px;
-    margin-top: auto; 
 }
 
 .footer-container {
@@ -172,7 +162,6 @@ footer {
 .edit-btn:hover, .info-icon:hover {
     background-color: #aed581;
 }
-
 .fa-github {
     color: #ffffff;
 }
